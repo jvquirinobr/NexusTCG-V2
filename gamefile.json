@@ -97,7 +97,7 @@
                   "section": "Vanguarda"
                 },
                 {
-                  "section": "Retaguarda"
+                  "section": "Mana"
                 }
               ],
               "style": {
@@ -158,19 +158,14 @@
             "height": 20,
             "alignment": "DECK",
             "displayedTitle": "Deck Extra",
-            "clickAction": "search"
+            "clickAction": "search",
+            "autoPayFrom": true
           },
           "Vanguarda": {
             "isHidden": "no",
             "height": 20,
             "alignment": "CENTER",
             "displayedTitle": "Vanguarda"
-          },
-          "Retaguarda": {
-            "isHidden": "yes",
-            "height": 20,
-            "alignment": "CENTER",
-            "displayedTitle": "Retaguarda"
           },
           "Dia": {
             "isHidden": "no",
@@ -195,6 +190,19 @@
             "height": 20,
             "alignment": "CENTER",
             "displayedTitle": "Zona de Eventos"
+          },
+          "Mana": {
+            "isHidden": "yes",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Retaguarda",
+            "noAutoPayTo": true
+          },
+          "Hand": {
+            "isHidden": "opponent-only",
+            "height": 20,
+            "alignment": "CENTER",
+            "autoPayFrom": true
           }
         },
         "categoriesAlreadyOnBoard": [
