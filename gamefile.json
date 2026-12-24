@@ -26,17 +26,7 @@
   "gameplay": {
     "Standart": {
       "beforeGameStart": {
-        "chooseAnotherStartingPlayer": true,
-        "initialBoardSetup": [
-          {
-            "drawFromTop": "Sideboard",
-            "count": 20,
-            "destination": "Deck_Adicional",
-            "overrideState": {
-              "isHidden": "yes"
-            }
-          }
-        ]
+        "chooseAnotherStartingPlayer": true
       },
       "mulligan": {
         "info": "Quer mulligar?",
@@ -167,7 +157,8 @@
             "isHidden": "yes",
             "height": 20,
             "alignment": "DECK",
-            "displayedTitle": "Deck Extra"
+            "displayedTitle": "Deck Extra",
+            "clickAction": "search"
           },
           "Vanguarda": {
             "isHidden": "no",
@@ -205,7 +196,10 @@
             "alignment": "CENTER",
             "displayedTitle": "Zona de Eventos"
           }
-        }
+        },
+        "categoriesAlreadyOnBoard": [
+          "Unidade Especial->Deck_Adicional"
+        ]
       }
     }
   }
