@@ -15,13 +15,400 @@
     "color": [
       "Vermelho"
     ],
+    "atributos": [
+      "Saiyajin",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
     "BP": 6000,
     "classe": [
       "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-002": {
+    "id": "PT01ST-DBZ-1-002",
+    "face": {
+      "front": {
+        "name": "Son Goku",
+        "type": "Unidade",
+        "cost": 7,
+        "image": "https://i.pinimg.com/736x/45/49/a2/4549a27cfd5c244cbe5a3b30479c7ecf.jpg"
+      }
+    },
+    "name": "Son Goku",
+    "type": "Unidade",
+    "cost": 7,
+    "color": [
+      "Vermelho"
     ],
     "atributos": [
       "Saiyajin",
       "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 7000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-003": {
+    "id": "PT01ST-DBZ-1-003",
+    "face": {
+      "front": {
+        "name": "Son Goku",
+        "type": "Unidade",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/70/56/0d/70560d97e188c1183cc6dd22fe186e93.jpg"
+      }
+    },
+    "name": "Son Goku",
+    "type": "Unidade",
+    "cost": 1,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Saiyajin",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 1500,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-004": {
+    "id": "PT01ST-DBZ-1-004",
+    "face": {
+      "front": {
+        "name": "Son Goku",
+        "type": "Unidade",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/ce/3d/f5/ce3df52b7666e561379ab4534f448db8.jpg"
+      }
+    },
+    "name": "Son Goku",
+    "type": "Unidade",
+    "cost": 1,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Saiyajin",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 1500,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-005": {
+    "id": "PT01ST-DBZ-1-005",
+    "face": {
+      "front": {
+        "name": "Son Goku",
+        "type": "Unidade",
+        "cost": 2,
+        "image": "https://i.pinimg.com/736x/39/89/35/398935919bad0383a0bb7dca057207b5.jpg"
+      }
+    },
+    "name": "Son Goku",
+    "type": "Unidade",
+    "cost": 2,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Saiyajin",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 2000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-006": {
+    "id": "PT01ST-DBZ-1-006",
+    "face": {
+      "front": {
+        "name": "Son Goku",
+        "type": "Unidade",
+        "cost": 2,
+        "image": "https://i.pinimg.com/736x/e8/02/2f/e8022f0858ed6e99a0f5513dc4f1d537.jpg"
+      }
+    },
+    "name": "Son Goku",
+    "type": "Unidade",
+    "cost": 2,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Saiyajin",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 2000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-007": {
+    "id": "PT01ST-DBZ-1-007",
+    "face": {
+      "front": {
+        "name": "Son Goku",
+        "type": "Unidade",
+        "cost": 3,
+        "image": "https://i.pinimg.com/736x/d9/87/b1/d987b1bb5f525b55decff64889a5d23b.jpg"
+      }
+    },
+    "name": "Son Goku",
+    "type": "Unidade",
+    "cost": 3,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Saiyajin",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 3000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-008": {
+    "id": "PT01ST-DBZ-1-008",
+    "face": {
+      "front": {
+        "name": "Son Goku",
+        "type": "Unidade",
+        "cost": 4,
+        "image": "https://i.pinimg.com/736x/e4/b0/b0/e4b0b09afeba117b8be75dc0f1d6b5b6.jpg"
+      }
+    },
+    "name": "Son Goku",
+    "type": "Unidade",
+    "cost": 4,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Saiyajin",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 4000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-009": {
+    "id": "PT01ST-DBZ-1-009",
+    "face": {
+      "front": {
+        "name": "Son Goku",
+        "type": "Unidade",
+        "cost": 5,
+        "image": "https://i.pinimg.com/736x/2b/41/89/2b418983d95bf9d084b5a5a33bcc0009.jpg"
+      }
+    },
+    "name": "Son Goku",
+    "type": "Unidade",
+    "cost": 5,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Saiyajin",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 5500,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-010": {
+    "id": "PT01ST-DBZ-1-010",
+    "face": {
+      "front": {
+        "name": "Kuririn",
+        "type": "Unidade",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/2c/ff/79/2cff79bbad2ee23c04fe79a8976042cc.jpg"
+      }
+    },
+    "name": "Kuririn",
+    "type": "Unidade",
+    "cost": 1,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Humano",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 1500,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-011": {
+    "id": "PT01ST-DBZ-1-011",
+    "face": {
+      "front": {
+        "name": "Kuririn",
+        "type": "Unidade",
+        "cost": 2,
+        "image": "https://i.pinimg.com/736x/8c/2b/38/8c2b38d1924c6e9efd94ea2754007acf.jpg"
+      }
+    },
+    "name": "Kuririn",
+    "type": "Unidade",
+    "cost": 2,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Humano",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 2500,
+    "classe": [
+      "Atirador"
+    ]
+  },
+  "PT01ST-DBZ-1-012": {
+    "id": "PT01ST-DBZ-1-012",
+    "face": {
+      "front": {
+        "name": "Son Gohan: Criança",
+        "type": "Unidade",
+        "cost": 2,
+        "image": "https://i.pinimg.com/736x/43/e0/86/43e086d3dec16ca0350c126ed21d1ddf.jpg"
+      }
+    },
+    "name": "Son Gohan: Criança",
+    "type": "Unidade",
+    "cost": 2,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Híbrido",
+      "Rabo de Oozaru",
+      "Guerreiro Z",
+      "Saiyajin",
+      "Humano"
+    ],
+    "raridade": "C",
+    "BP": 3000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-013": {
+    "id": "PT01ST-DBZ-1-013",
+    "face": {
+      "front": {
+        "name": "Son Gohan: Criança",
+        "type": "Unidade",
+        "cost": 5,
+        "image": "https://i.pinimg.com/736x/6a/85/f1/6a85f19fc35782585988f6c644b03528.jpg"
+      }
+    },
+    "name": "Son Gohan: Criança",
+    "type": "Unidade",
+    "cost": 5,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Híbrido",
+      "Guerreiro Z",
+      "Saiyajin",
+      "Humano"
+    ],
+    "raridade": "C",
+    "BP": 5000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-014": {
+    "id": "PT01ST-DBZ-1-014",
+    "face": {
+      "front": {
+        "name": "Piccolo",
+        "type": "Unidade",
+        "cost": 3,
+        "image": "https://i.pinimg.com/736x/cf/47/3e/cf473e0fc59e4d98037aa97b1999c990.jpg"
+      }
+    },
+    "name": "Piccolo",
+    "type": "Unidade",
+    "cost": 3,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Namekuseijin",
+      "Guerreiro Z"
+    ],
+    "raridade": "C",
+    "BP": 3500,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-015": {
+    "id": "PT01ST-DBZ-1-015",
+    "face": {
+      "front": {
+        "name": "Herói chega para a luta",
+        "type": "Evento",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/ae/40/10/ae4010bb2c70e3c519bfc1a17516c983.jpg"
+      }
+    },
+    "name": "Herói chega para a luta",
+    "type": "Evento",
+    "cost": 1,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Ação",
+      "Son Goku"
+    ],
+    "raridade": "C"
+  },
+  "PT01ST-DBZ-1-016": {
+    "id": "PT01ST-DBZ-1-016",
+    "face": {
+      "front": {
+        "name": "Kaioken Rush",
+        "type": "Evento",
+        "cost": 4,
+        "image": "https://i.pinimg.com/736x/e0/6c/e4/e06ce4bf746198cd4ca701c8eb256bec.jpg"
+      }
+    },
+    "name": "Kaioken Rush",
+    "type": "Evento",
+    "cost": 4,
+    "color": [
+      "Vermelho"
+    ],
+    "atributos": [
+      "Técnica",
+      "Son Goku"
     ],
     "raridade": "C"
   }
