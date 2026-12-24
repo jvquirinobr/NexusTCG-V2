@@ -1,0 +1,28 @@
+{
+  "PT01ST-DBZ-1-001": {
+    "id": "PT01ST-DBZ-1-001",
+    "face": {
+      "front": {
+        "name": "Son Goku",
+        "type": "Unidade",
+        "cost": 6,
+        "image": "https://SEU-LINK/PT01ST-DBZ-1-001.webp"
+      }
+    },
+    "name": "Son Goku",
+    "type": "Unidade",
+    "cost": 6,
+    "color": [
+      "Vermelho"
+    ],
+    "BP": 6000,
+    "classe": [
+      "Lutador"
+    ],
+    "atributos": [
+      "Saiyajin",
+      "Guerreiro Z"
+    ],
+    "raridade": "C"
+  }
+}

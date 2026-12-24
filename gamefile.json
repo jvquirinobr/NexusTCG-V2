@@ -1,0 +1,212 @@
+{
+  "name": "Nexus Collision",
+  "menuBackgroundImage": "https://i.pinimg.com/736x/b5/92/94/b5929405156277e491c41a15a6904b4f.jpg",
+  "defaultRessources": {
+    "backgrounds": [],
+    "decksUrl": ""
+  },
+  "customHelp": "Abaixo está o livro de regras do card game:\n\nhttps://docs.google.com/document/d/1A7FFNsqI-ALPORRPWHUfRdPFhaP3syn-NsyjnK9h64k/view?usp=sharing",
+  "cardRotation": 90,
+  "cards": {
+    "dataUrl": "https://raw.githubusercontent.com/jvquirinobr/Nexus-TCG/refs/heads/main/cards.json",
+    "cardBack": "https://i.pinimg.com/736x/72/4b/f6/724bf6d03df600ae10587f0991eee070.jpg"
+  },
+  "deckBuilding": {
+    "mainFilters": [
+      "type",
+      "name"
+    ],
+    "formats": [
+      {
+        "title": "Standart",
+        "gameplay": "Standart"
+      }
+    ]
+  },
+  "gameplay": {
+    "Standart": {
+      "beforeGameStart": {
+        "chooseAnotherStartingPlayer": true,
+        "initialBoardSetup": [
+          {
+            "drawFromTop": "Sideboard",
+            "count": 20,
+            "destination": "Deck_Adicional",
+            "overrideState": {
+              "isHidden": "yes"
+            }
+          }
+        ]
+      },
+      "mulligan": {
+        "info": "Quer mulligar?",
+        "startingHandSize": 7,
+        "mulliganCount": {
+          "min": 0,
+          "max": 1
+        },
+        "mulliganCycle": {
+          "steps": [
+            "toBottom",
+            "draw"
+          ],
+          "selectionRange": {
+            "min": 7,
+            "max": 7
+          },
+          "keepCardsOrder": false
+        }
+      },
+      "newTurn": {
+        "drawOnStart": false,
+        "drawPerTurn": 1,
+        "sharedTurn": false
+      },
+      "draggableTokens": [
+        {
+          "id": "burn",
+          "name": "Queimadura",
+          "image": "https://cdn.uploaded.photo/2026/09/15/Queimadura.th.png"
+        },
+        {
+          "id": "poison",
+          "name": "Veneno",
+          "image": "https://cdn.uploaded.photo/2026/08/17/Veneno.th.png"
+        },
+        {
+          "id": "paralyse",
+          "name": "Paralisia",
+          "image": "https://cdn.uploaded.photo/2026/08/17/Paralisia.th.png"
+        },
+        {
+          "id": "bleed",
+          "name": "Sangramento",
+          "image": "https://cdn.uploaded.photo/2026/08/17/Sangramento.th.png"
+        }
+      ],
+      "defaultNotes": "",
+      "tokens": [],
+      "countersStartingValues": [
+        10
+      ],
+      "hideFacedDownCards": false,
+      "sections": {
+        "layout": {
+          "direction": "row",
+          "content": [
+            {
+              "section": "Deck_Adicional",
+              "style": {
+                "width": "12%"
+              }
+            },
+            {
+              "direction": "column",
+              "content": [
+                {
+                  "section": "Vanguarda"
+                },
+                {
+                  "section": "Retaguarda"
+                }
+              ],
+              "style": {
+                "width": "55%"
+              }
+            },
+            {
+              "direction": "column",
+              "content": [
+                {
+                  "direction": "row",
+                  "content": [
+                    {
+                      "section": "Dia",
+                      "style": {
+                        "width": "33%"
+                      }
+                    },
+                    {
+                      "section": "Tarde",
+                      "style": {
+                        "width": "33%"
+                      }
+                    },
+                    {
+                      "section": "Noite",
+                      "style": {
+                        "width": "33%"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "section": "Zona_de_Eventos"
+                }
+              ],
+              "style": {
+                "width": "33%"
+              }
+            }
+          ]
+        },
+        "autoPlayFromHand": {
+          "Unidade": "Vanguarda",
+          "Unidade Especial": "Vanguarda",
+          "Evento": "Stack",
+          "Evento Contínuo": "Stack"
+        },
+        "autoPlayFromStack": {
+          "Unidade": "Vanguarda",
+          "Unidade Especial": "Vanguarda",
+          "Evento": "Discard",
+          "Evento Contínuo": "Zona_de_Eventos"
+        },
+        "sectionsDict": {
+          "Deck_Adicional": {
+            "isHidden": "yes",
+            "height": 20,
+            "alignment": "DECK",
+            "displayedTitle": "Deck Extra"
+          },
+          "Vanguarda": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Vanguarda"
+          },
+          "Retaguarda": {
+            "isHidden": "yes",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Retaguarda"
+          },
+          "Dia": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Dia"
+          },
+          "Tarde": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Tarde"
+          },
+          "Noite": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Noite"
+          },
+          "Zona_de_Eventos": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Zona de Eventos"
+          }
+        }
+      }
+    }
+  }
+}
