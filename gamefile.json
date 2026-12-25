@@ -159,7 +159,8 @@
             "alignment": "DECK",
             "displayedTitle": "Deck Extra",
             "clickAction": "search",
-            "autoPayFrom": true
+            "autoPayFrom": true,
+            "noAutoPayTo": true
           },
           "Vanguarda": {
             "isHidden": "no",
