@@ -411,5 +411,411 @@
       "Son Goku"
     ],
     "raridade": "C"
+  },
+  "PT01ST-DBZ-1-017": {
+    "id": "PT01ST-DBZ-1-017",
+    "face": {
+      "front": {
+        "name": "Bulma Briefs (PT01ST-DBZ-1-017)",
+        "type": "Unidade",
+        "cost": 5,
+        "image": "https://i.pinimg.com/736x/3a/83/0a/3a830af93ed655873555b2fe751ccfd1.jpg"
+      }
+    },
+    "name": "Bulma Briefs (PT01ST-DBZ-1-017)",
+    "type": "Unidade",
+    "cost": 5,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Humano",
+      "Cientista",
+      "Corporação Cápsula"
+    ],
+    "raridade": "C",
+    "BP": 4500,
+    "classe": [
+      "Atirador"
+    ]
+  },
+  "PT01ST-DBZ-1-018": {
+    "id": "PT01ST-DBZ-1-018",
+    "face": {
+      "front": {
+        "name": "Bulma Briefs (PT01ST-DBZ-1-018)",
+        "type": "Unidade",
+        "cost": 4,
+        "image": "https://i.pinimg.com/736x/07/df/1e/07df1eda890b4999d85339a749510d8e.jpg"
+      }
+    },
+    "name": "Bulma Briefs (PT01ST-DBZ-1-018)",
+    "type": "Unidade",
+    "cost": 4,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Humano",
+      "Cientista",
+      "Corporação Cápsula"
+    ],
+    "raridade": "C",
+    "BP": 4000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-019": {
+    "id": "PT01ST-DBZ-1-019",
+    "face": {
+      "front": {
+        "name": "Bulma Briefs: Jovem (PT01ST-DBZ-1-019)",
+        "type": "Unidade",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/7a/00/37/7a00378fd7054ee53d04fc69ddd373c7.jpg"
+      }
+    },
+    "name": "Bulma Briefs: Jovem (PT01ST-DBZ-1-019)",
+    "type": "Unidade",
+    "cost": 1,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Humano",
+      "Cientista",
+      "Corporação Cápsula"
+    ],
+    "raridade": "C",
+    "BP": 1000,
+    "classe": [
+      "Atirador"
+    ]
+  },
+  "PT01ST-DBZ-1-020": {
+    "id": "PT01ST-DBZ-1-020",
+    "face": {
+      "front": {
+        "name": "Bulma Briefs: Jovem (PT01ST-DBZ-1-020)",
+        "type": "Unidade",
+        "cost": 2,
+        "image": "https://i.pinimg.com/736x/1e/f5/dc/1ef5dc0da66def8127113f13ee4558a7.jpg"
+      }
+    },
+    "name": "Bulma Briefs: Jovem (PT01ST-DBZ-1-020)",
+    "type": "Unidade",
+    "cost": 2,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Humano",
+      "Cientista",
+      "Corporação Cápsula"
+    ],
+    "raridade": "C",
+    "BP": 2000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-021": {
+    "id": "PT01ST-DBZ-1-021",
+    "face": {
+      "front": {
+        "name": "Bulma Briefs (PT01ST-DBZ-1-021)",
+        "type": "Unidade",
+        "cost": 2,
+        "image": "https://i.pinimg.com/736x/9c/32/9c/9c329c84b252b0655e860572e144a5cc.jpg"
+      }
+    },
+    "name": "Bulma Briefs (PT01ST-DBZ-1-021)",
+    "type": "Unidade",
+    "cost": 2,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Humano",
+      "Cientista",
+      "Corporação Cápsula"
+    ],
+    "raridade": "C",
+    "BP": 1500,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-022": {
+    "id": "PT01ST-DBZ-1-022",
+    "face": {
+      "front": {
+        "name": "Son Goku: Criança (PT01ST-DBZ-1-022)",
+        "type": "Unidade",
+        "cost": 2,
+        "image": "https://i.pinimg.com/736x/e0/99/0c/e0990c2afecdfbfc7223439f0d520c27.jpg"
+      }
+    },
+    "name": "Son Goku: Criança (PT01ST-DBZ-1-022)",
+    "type": "Unidade",
+    "cost": 2,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Saiyajin"
+    ],
+    "raridade": "C",
+    "BP": 3000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-023": {
+    "id": "PT01ST-DBZ-1-023",
+    "face": {
+      "front": {
+        "name": "Son Goku: Criança (PT01ST-DBZ-1-023)",
+        "type": "Unidade",
+        "cost": 2,
+        "image": "https://i.pinimg.com/736x/00/4a/a6/004aa6d86e51157a6621321999f4cf61.jpg"
+      }
+    },
+    "name": "Son Goku: Criança (PT01ST-DBZ-1-023)",
+    "type": "Unidade",
+    "cost": 2,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Saiyajin"
+    ],
+    "raridade": "C",
+    "BP": 3000,
+    "classe": [
+      "Gladiador"
+    ]
+  },
+  "PT01ST-DBZ-1-024": {
+    "id": "PT01ST-DBZ-1-024",
+    "face": {
+      "front": {
+        "name": "Oolong (PT01ST-DBZ-1-024)",
+        "type": "Unidade",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/a2/4e/b2/a24eb2dba5cb8ecb7304e410143daa8e.jpg"
+      }
+    },
+    "name": "Oolong (PT01ST-DBZ-1-024)",
+    "type": "Unidade",
+    "cost": 1,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Antropomórfico"
+    ],
+    "raridade": "C",
+    "BP": 1500,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-025": {
+    "id": "PT01ST-DBZ-1-025",
+    "face": {
+      "front": {
+        "name": "Oolong (PT01ST-DBZ-1-025)",
+        "type": "Unidade",
+        "cost": 2,
+        "image": "https://i.pinimg.com/736x/ea/77/5f/ea775fc9dde3c63c6317d3f0ddc50ccd.jpg"
+      }
+    },
+    "name": "Oolong (PT01ST-DBZ-1-025)",
+    "type": "Unidade",
+    "cost": 2,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Antropomórfico"
+    ],
+    "raridade": "C",
+    "BP": 2500,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-026": {
+    "id": "PT01ST-DBZ-1-026",
+    "face": {
+      "front": {
+        "name": "Launch: Bondosa (PT01ST-DBZ-1-026)",
+        "type": "Unidade",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/d6/2d/f5/d62df566d81e55a5d1d1ca0c96da8157.jpg"
+      }
+    },
+    "name": "Launch: Bondosa (PT01ST-DBZ-1-026)",
+    "type": "Unidade",
+    "cost": 1,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Humano"
+    ],
+    "raridade": "C",
+    "BP": 1000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-027": {
+    "id": "PT01ST-DBZ-1-027",
+    "face": {
+      "front": {
+        "name": "Launch: Bondosa (PT01ST-DBZ-1-027)",
+        "type": "Unidade",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/ee/b7/31/eeb73153320355ba8254580634cd13f0.jpg"
+      }
+    },
+    "name": "Launch: Bondosa (PT01ST-DBZ-1-027)",
+    "type": "Unidade",
+    "cost": 1,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Humano"
+    ],
+    "raridade": "C",
+    "BP": 500,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-028": {
+    "id": "PT01ST-DBZ-1-028",
+    "face": {
+      "front": {
+        "name": "Launch: Maléfica (PT01ST-DBZ-1-028)",
+        "type": "Unidade",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/42/d8/55/42d8550d6fef903b1acf05495bb2f8ff.jpg"
+      }
+    },
+    "name": "Launch: Maléfica (PT01ST-DBZ-1-028)",
+    "type": "Unidade",
+    "cost": 1,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Humano"
+    ],
+    "raridade": "C",
+    "BP": 1000,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-029": {
+    "id": "PT01ST-DBZ-1-029",
+    "face": {
+      "front": {
+        "name": "Launch: Maléfica (PT01ST-DBZ-1-029)",
+        "type": "Unidade",
+        "cost": 7,
+        "image": "https://i.pinimg.com/736x/ee/f5/b7/eef5b764feacb5304c11282f8d96acc5.jpg"
+      }
+    },
+    "name": "Launch: Maléfica (PT01ST-DBZ-1-029)",
+    "type": "Unidade",
+    "cost": 7,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Humano"
+    ],
+    "raridade": "C",
+    "BP": 8000,
+    "classe": [
+      "Atirador"
+    ]
+  },
+  "PT01ST-DBZ-1-030": {
+    "id": "PT01ST-DBZ-1-030",
+    "face": {
+      "front": {
+        "name": "Dr. Briefs (PT01ST-DBZ-1-030)",
+        "type": "Unidade",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/64/58/6f/64586fe4a49f2aaf7121beb60529cca9.jpg"
+      }
+    },
+    "name": "Dr. Briefs (PT01ST-DBZ-1-030)",
+    "type": "Unidade",
+    "cost": 1,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Humano",
+      "Cientista",
+      "Corporação Cápsula"
+    ],
+    "raridade": "C",
+    "BP": 500,
+    "classe": [
+      "Lutador"
+    ]
+  },
+  "PT01ST-DBZ-1-031": {
+    "id": "PT01ST-DBZ-1-031",
+    "face": {
+      "front": {
+        "name": "Sedução da Bulma (PT01ST-DBZ-1-031)",
+        "type": "Evento",
+        "cost": 1,
+        "image": "https://i.pinimg.com/736x/c9/76/6e/c9766e06599bdb105935b0bbf8b38d3e.jpg"
+      }
+    },
+    "name": "Sedução da Bulma (PT01ST-DBZ-1-031)",
+    "type": "Evento",
+    "cost": 1,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Ação",
+      "Bulma Briefs"
+    ],
+    "raridade": "C"
+  },
+  "PT01ST-DBZ-1-032": {
+    "id": "PT01ST-DBZ-1-032",
+    "face": {
+      "front": {
+        "name": "Banho revigorante (PT01ST-DBZ-1-032)",
+        "type": "Evento",
+        "cost": 0,
+        "image": "https://i.pinimg.com/736x/77/49/a9/7749a9117f34eae7cde75c7a4de5799a.jpg"
+      }
+    },
+    "name": "Banho revigorante (PT01ST-DBZ-1-032)",
+    "type": "Evento",
+    "cost": 0,
+    "color": [
+      "Azul"
+    ],
+    "atributos": [
+      "Ação",
+      "Bulma Briefs"
+    ],
+    "raridade": "C"
   }
 }
