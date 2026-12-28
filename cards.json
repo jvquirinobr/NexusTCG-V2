@@ -23,6 +23,11 @@
     "BP": 6000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-002": {
@@ -49,6 +54,11 @@
     "BP": 7000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-003": {
@@ -75,6 +85,11 @@
     "BP": 1500,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-004": {
@@ -101,6 +116,11 @@
     "BP": 1500,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-005": {
@@ -127,6 +147,11 @@
     "BP": 2000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-006": {
@@ -153,6 +178,11 @@
     "BP": 2000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-007": {
@@ -179,6 +209,11 @@
     "BP": 3000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-008": {
@@ -205,6 +240,11 @@
     "BP": 4000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-009": {
@@ -231,6 +271,11 @@
     "BP": 5500,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-010": {
@@ -257,6 +302,11 @@
     "BP": 1500,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-011": {
@@ -283,6 +333,11 @@
     "BP": 2500,
     "classe": [
       "Atirador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-012": {
@@ -312,6 +367,11 @@
     "BP": 3000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-013": {
@@ -340,6 +400,11 @@
     "BP": 5000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-014": {
@@ -366,6 +431,11 @@
     "BP": 3500,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-015": {
@@ -388,7 +458,12 @@
       "Ação",
       "Son Goku"
     ],
-    "raridade": "C"
+    "raridade": "C",
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
+    ]
   },
   "PT01ST-DBZ-1-016": {
     "id": "PT01ST-DBZ-1-016",
@@ -410,7 +485,12 @@
       "Técnica",
       "Son Goku"
     ],
-    "raridade": "C"
+    "raridade": "C",
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
+    ]
   },
   "PT01ST-DBZ-1-017": {
     "id": "PT01ST-DBZ-1-017",
@@ -437,6 +517,11 @@
     "BP": 4500,
     "classe": [
       "Atirador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-018": {
@@ -464,6 +549,11 @@
     "BP": 4000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-019": {
@@ -491,6 +581,11 @@
     "BP": 1000,
     "classe": [
       "Atirador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-020": {
@@ -518,6 +613,11 @@
     "BP": 2000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-021": {
@@ -545,6 +645,11 @@
     "BP": 1500,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-022": {
@@ -570,6 +675,11 @@
     "BP": 3000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-023": {
@@ -595,6 +705,11 @@
     "BP": 3000,
     "classe": [
       "Gladiador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-024": {
@@ -620,6 +735,11 @@
     "BP": 1500,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-025": {
@@ -645,6 +765,11 @@
     "BP": 2500,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-026": {
@@ -670,6 +795,11 @@
     "BP": 1000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-027": {
@@ -695,6 +825,11 @@
     "BP": 500,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-028": {
@@ -720,6 +855,11 @@
     "BP": 1000,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-029": {
@@ -745,6 +885,11 @@
     "BP": 8000,
     "classe": [
       "Atirador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-030": {
@@ -772,6 +917,11 @@
     "BP": 500,
     "classe": [
       "Lutador"
+    ],
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
     ]
   },
   "PT01ST-DBZ-1-031": {
@@ -794,7 +944,12 @@
       "Ação",
       "Bulma Briefs"
     ],
-    "raridade": "C"
+    "raridade": "C",
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
+    ]
   },
   "PT01ST-DBZ-1-032": {
     "id": "PT01ST-DBZ-1-032",
@@ -816,7 +971,12 @@
       "Ação",
       "Bulma Briefs"
     ],
-    "raridade": "C"
+    "raridade": "C",
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
+    ]
   },
   "TESTE-001": {
     "id": "TESTE-001",
@@ -841,6 +1001,56 @@
     "atributos": [
       "Teste"
     ],
-    "raridade": "C"
+    "raridade": "C",
+    "tokens": [
+      "FICHA-001",
+      "FICHA-002",
+      "FICHA-003"
+    ]
+  },
+  "FICHA-001": {
+    "id": "FICHA-001",
+    "face": {
+      "front": {
+        "name": "Ficha 01",
+        "type": "Ficha",
+        "cost": 0,
+        "image": "https://i.pinimg.com/736x/92/88/fc/9288fcd791716b7620fcb9fb71e4643e.jpg"
+      }
+    },
+    "name": "Ficha 01",
+    "type": "Ficha",
+    "cost": 0,
+    "isToken": true
+  },
+  "FICHA-002": {
+    "id": "FICHA-002",
+    "face": {
+      "front": {
+        "name": "Ficha 02",
+        "type": "Ficha",
+        "cost": 0,
+        "image": "https://i.pinimg.com/736x/b5/51/15/b55115894c84324b2a688be733cbed92.jpg"
+      }
+    },
+    "name": "Ficha 02",
+    "type": "Ficha",
+    "cost": 0,
+    "isToken": true
+  },
+  "FICHA-003": {
+    "id": "FICHA-003",
+    "face": {
+      "front": {
+        "name": "Ficha 03",
+        "type": "Ficha",
+        "cost": 0,
+        "image": "https://i.pinimg.com/736x/4d/a2/8b/4da28ba3563aa34ca5e95d103f205c0d.jpg"
+      }
+    },
+    "name": "Ficha 03",
+    "type": "Ficha",
+    "cost": 0,
+    "isToken": true
   }
 }
