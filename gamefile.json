@@ -72,6 +72,26 @@
           "id": "bleed",
           "name": "Sangramento",
           "image": "https://cdn.uploaded.photo/2026/08/17/Sangramento.th.png"
+        },
+        {
+          "id": "freeze",
+          "name": "Freeze",
+          "image": "https://cdn.uploaded.photo/2026/08/17/Congelamento.png"
+        },
+        {
+          "id": "pin1",
+          "name": "Pin 1",
+          "image": "https://cdn.uploaded.photo/2026/08/19/Geral-2.png"
+        },
+        {
+          "id": "pin2",
+          "name": "Pin 2",
+          "image": "https://cdn.uploaded.photo/2026/08/19/Geral-1.png"
+        },
+        {
+          "id": "pin3",
+          "name": "Pin 3",
+          "image": "https://cdn.uploaded.photo/2026/08/19/Geral-3.png"
         }
       ],
       "defaultNotes": "",
