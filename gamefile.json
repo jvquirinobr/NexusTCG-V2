@@ -6,7 +6,7 @@
     "decksUrl": ""
   },
   "customHelp": "Abaixo está o livro de regras do card game:\n\nhttps://docs.google.com/document/d/1A7FFNsqI-ALPORRPWHUfRdPFhaP3syn-NsyjnK9h64k/view?usp=sharing",
-  "cardRotation": 90,
+  "cardRotation": 45,
   "cards": {
     "dataUrl": "https://raw.githubusercontent.com/jvquirinobr/NexusTCG-V2/refs/heads/main/cards.json",
     "cardBack": "https://i.pinimg.com/736x/72/4b/f6/724bf6d03df600ae10587f0991eee070.jpg"
@@ -19,9 +19,19 @@
     "formats": [
       {
         "title": "Standart",
-        "gameplay": "Standart"
+        "gameplay": "Standart",
+        "deckRuleset": "Standart"
       }
-    ]
+    ],
+    "deckRulesets": {
+      "Standart": {
+        "general": {
+          "min": 50,
+          "max": 60,
+          "maxPerCard": 4
+        }
+      }
+    }
   },
   "gameplay": {
     "Standart": {
