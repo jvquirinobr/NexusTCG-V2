@@ -817,5 +817,30 @@
       "Bulma Briefs"
     ],
     "raridade": "C"
+  },
+  "TESTE-001": {
+    "id": "TESTE-001",
+    "face": {
+      "front": {
+        "name": "Guerreiro de Teste (TESTE-001)",
+        "type": "Unidade Especial",
+        "cost": 3,
+        "image": "https://i.pinimg.com/736x/9f/17/7d/9f177d240c0b96a1f711ade4066dcb32.jpg"
+      }
+    },
+    "name": "Guerreiro de Teste (TESTE-001)",
+    "type": "Unidade Especial",
+    "cost": 3,
+    "color": [
+      "Vermelho"
+    ],
+    "BP": 5000,
+    "classe": [
+      "Lutador"
+    ],
+    "atributos": [
+      "Teste"
+    ],
+    "raridade": "C"
   }
 }
