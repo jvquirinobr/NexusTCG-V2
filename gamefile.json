@@ -138,27 +138,7 @@
               "direction": "column",
               "content": [
                 {
-                  "direction": "row",
-                  "content": [
-                    {
-                      "section": "Dia",
-                      "style": {
-                        "width": "33%"
-                      }
-                    },
-                    {
-                      "section": "Tarde",
-                      "style": {
-                        "width": "33%"
-                      }
-                    },
-                    {
-                      "section": "Noite",
-                      "style": {
-                        "width": "33%"
-                      }
-                    }
-                  ]
+                  "section": "Cenarios"
                 },
                 {
                   "section": "Zona_de_Eventos"
@@ -174,13 +154,15 @@
           "Unidade": "Vanguarda",
           "Unidade Especial": "Vanguarda",
           "Evento": "Stack",
-          "Evento Contínuo": "Stack"
+          "Evento Contínuo": "Stack",
+          "Cenário": "Stack"
         },
         "autoPlayFromStack": {
           "Unidade": "Vanguarda",
           "Unidade Especial": "Vanguarda",
           "Evento": "Discard",
-          "Evento Contínuo": "Zona_de_Eventos"
+          "Evento Contínuo": "Zona_de_Eventos",
+          "Cenário": "Cenarios"
         },
         "sectionsDict": {
           "Deck_Adicional": {
@@ -197,24 +179,6 @@
             "height": 20,
             "alignment": "CENTER",
             "displayedTitle": "Vanguarda"
-          },
-          "Dia": {
-            "isHidden": "no",
-            "height": 20,
-            "alignment": "CENTER",
-            "displayedTitle": "Dia"
-          },
-          "Tarde": {
-            "isHidden": "no",
-            "height": 20,
-            "alignment": "CENTER",
-            "displayedTitle": "Tarde"
-          },
-          "Noite": {
-            "isHidden": "no",
-            "height": 20,
-            "alignment": "CENTER",
-            "displayedTitle": "Noite"
           },
           "Zona_de_Eventos": {
             "isHidden": "no",
@@ -234,6 +198,13 @@
             "height": 20,
             "alignment": "CENTER",
             "autoPayFrom": true
+          },
+          "Cenarios": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Cenários",
+            "isHorizontalAllowed": true
           }
         },
         "categoriesAlreadyOnBoard": [
