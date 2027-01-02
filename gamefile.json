@@ -115,7 +115,15 @@
           "direction": "row",
           "content": [
             {
-              "section": "Deck_Adicional",
+              "direction": "column",
+              "content": [
+                {
+                  "section": "Deck_Adicional"
+                },
+                {
+                  "section": "Materias_Volateis"
+                }
+              ],
               "style": {
                 "width": "12%"
               }
@@ -205,6 +213,13 @@
             "alignment": "CENTER",
             "displayedTitle": "Cenários",
             "isHorizontalAllowed": true
+          },
+          "Materias_Volateis": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Matérias Voláteis",
+            "noAutoPayTo": true
           }
         },
         "categoriesAlreadyOnBoard": [
