@@ -20,7 +20,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 2000,
     "classe": [
@@ -55,7 +54,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 3000,
     "classe": [
@@ -90,7 +88,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 5500,
     "classe": [
@@ -126,7 +123,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 2000,
     "classe": [
@@ -162,7 +158,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 3000,
     "classe": [
@@ -197,7 +192,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 2000,
     "classe": [
@@ -232,7 +226,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 2500,
     "classe": [
@@ -267,7 +260,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 4000,
     "classe": [
@@ -302,7 +294,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 2000,
     "classe": [
@@ -337,7 +328,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 3500,
     "classe": [
@@ -372,7 +362,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 3000,
     "classe": [
@@ -407,7 +396,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 1500,
     "classe": [
@@ -442,7 +430,6 @@
       "Artista Marcial",
       "Guerreiro Z"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 1000,
     "classe": [
@@ -476,7 +463,6 @@
       "Humano",
       "Espadachim"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 2500,
     "classe": [
@@ -512,7 +498,6 @@
       "Guerreiro Z",
       "Super Saiyajin"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 8000,
     "classe": [
@@ -548,7 +533,6 @@
       "Guerreiro Z",
       "Super Saiyajin"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "BP": 5000,
     "classe": [
@@ -582,7 +566,6 @@
       "Técnica",
       "Son Goku"
     ],
-    "simbolo": "R",
     "raridade": "C",
     "tokens": [
       "FICHA-001",
@@ -690,7 +673,6 @@
       "Terrestre",
       "Aquático"
     ],
-    "simbolo": "R",
     "numero": 1,
     "raridade": "C",
     "tokens": [
@@ -722,7 +704,6 @@
       "Cientista",
       "Corporação Cápsula"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 1000,
     "classe": [
@@ -757,7 +738,6 @@
       "Cientista",
       "Corporação Cápsula"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 2000,
     "classe": [
@@ -790,7 +770,6 @@
     "atributos": [
       "Humano"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 3000,
     "classe": [
@@ -823,7 +802,6 @@
     "atributos": [
       "Humano"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 2500,
     "classe": [
@@ -854,7 +832,6 @@
       "Azul"
     ],
     "atributos": [],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 2000,
     "classe": [
@@ -885,7 +862,6 @@
       "Azul"
     ],
     "atributos": [],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 5000,
     "classe": [
@@ -918,7 +894,6 @@
     "atributos": [
       "Saiyajin"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 3000,
     "classe": [
@@ -951,7 +926,6 @@
     "atributos": [
       "Saiyajin"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 3000,
     "classe": [
@@ -985,7 +959,6 @@
       "Ninja",
       "Gangue Pilaf"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 3000,
     "classe": [
@@ -1019,7 +992,6 @@
       "Humano",
       "Gangue Pilaf"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 3000,
     "classe": [
@@ -1052,7 +1024,6 @@
     "atributos": [
       "Gangue Pilaf"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 3000,
     "classe": [
@@ -1087,7 +1058,6 @@
       "Saiyajin",
       "Artista Marcial"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 6000,
     "classe": [
@@ -1121,7 +1091,6 @@
       "Humano",
       "Corporação Cápsula"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 1500,
     "classe": [
@@ -1154,7 +1123,6 @@
     "atributos": [
       "Humano"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 7000,
     "classe": [
@@ -1189,7 +1157,6 @@
       "Cientista",
       "Corporação Cápsula"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "BP": 5000,
     "classe": [
@@ -1223,7 +1190,6 @@
       "Ação",
       "Bulma"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "tokens": [
       "FICHA-001",
@@ -1253,7 +1219,6 @@
       "Ação",
       "Bulma"
     ],
-    "simbolo": "B",
     "raridade": "C",
     "tokens": [
       "FICHA-001",
@@ -1285,7 +1250,6 @@
       "Cidade",
       "Terrestre"
     ],
-    "simbolo": "B",
     "numero": 2,
     "raridade": "C",
     "tokens": [
@@ -1318,7 +1282,6 @@
       "Deserto",
       "Terrestre"
     ],
-    "simbolo": "B",
     "numero": 1,
     "raridade": "C",
     "tokens": [
