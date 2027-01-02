@@ -3,7 +3,7 @@
   "menuBackgroundImage": "https://i.pinimg.com/736x/45/15/40/45154077b159bbdb4ff0fb9a487cf552.jpg",
   "defaultRessources": {
     "backgrounds": [],
-    "decksUrl": ""
+    "decksUrl": "https://raw.githubusercontent.com/jvquirinobr/NexusTCG-V2/refs/heads/main/decks.json"
   },
   "customHelp": "Abaixo está o livro de regras do card game:\n\nhttps://docs.google.com/document/d/1A7FFNsqI-ALPORRPWHUfRdPFhaP3syn-NsyjnK9h64k/view?usp=sharing",
   "cardRotation": 45,
