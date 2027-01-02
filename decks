@@ -1,0 +1,198 @@
+[
+  {
+    "title": "RED / SON GOKU",
+    "id": "nexus-red-son-goku",
+    "cardCount": 58,
+    "createdAt": "2027-01-02T00:00:00.000Z",
+    "lastModifiedAt": "2027-01-02T00:00:00.000Z",
+    "game": "Nexus V2",
+    "format": [
+      "Standart"
+    ],
+    "deckList": {
+      "categoriesOrder": [
+        "Unidade",
+        "Evento",
+        "Cenário"
+      ],
+      "Unidade": [
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-001"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-002"
+        },
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-003"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-004"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-005"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-006"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-007"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-008"
+        },
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-009"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-010"
+        },
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-011"
+        },
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-012"
+        },
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-013"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-014"
+        },
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-015"
+        },
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-016"
+        }
+      ],
+      "Evento": [
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-017"
+        }
+      ],
+      "Cenário": [
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-018"
+        }
+      ]
+    }
+  },
+  {
+    "title": "BLUE / BULMA",
+    "id": "nexus-blue-bulma",
+    "cardCount": 57,
+    "createdAt": "2027-01-02T00:00:00.000Z",
+    "lastModifiedAt": "2027-01-02T00:00:00.000Z",
+    "game": "Nexus V2",
+    "format": [
+      "Standart"
+    ],
+    "deckList": {
+      "categoriesOrder": [
+        "Unidade",
+        "Evento",
+        "Cenário"
+      ],
+      "Unidade": [
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-019"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-020"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-021"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-022"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-023"
+        },
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-024"
+        },
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-025"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-026"
+        },
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-027"
+        },
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-028"
+        },
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-029"
+        },
+        {
+          "count": 4,
+          "id": "PT01ST-DBZ-1-030"
+        },
+        {
+          "count": 3,
+          "id": "PT01ST-DBZ-1-031"
+        },
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-032"
+        },
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-033"
+        }
+      ],
+      "Evento": [
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-034"
+        },
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-035"
+        }
+      ],
+      "Cenário": [
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-036"
+        },
+        {
+          "count": 2,
+          "id": "PT01ST-DBZ-1-037"
+        }
+      ]
+    }
+  }
+]
